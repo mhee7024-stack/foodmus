@@ -1,0 +1,105 @@
+@charset "utf-8";
+
+@import url('https://fonts.googleapis.com/css?family=Nanum+Gothic:700');
+@import url('https://fonts.googleapis.com/css?family=Nanum+Gothic:700|Roboto:700');
+@import url('https://fonts.googleapis.com/css?family=Nanum+Myeongjo&display=swap');
+
+/* CSS Reset */
+
+html, body, div , span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video{margin: 0; padding: 0; border: 0; font-size: 100%;}
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section{display: block;}
+body,input,textarea,select,button,table{font-family:'돋움',Dotum,'굴림',Gulim,AppleGothic,sans-serif; font-size:14px;color: #333}
+h1,h2,h3,h4,h5,h6{font-weight: normal}
+addess{font-style: normal}
+table{border-collapse: collapse}
+ol, ul{list-style: none;}
+img{border: 0;vertical-align: top}
+a{color: #333;text-decoration: none}
+
+.hidden{position: absolute;left: -1000%;top: 0;display: block;width: 1px;overflow: hidden;color: #fff}
+
+/*skip nav영역*/
+#skipNav{position:relative;width:100%;overflow:hidden;z-index: 110}
+#skipNav a{display:block; height:1px; margin-bottom:-1px;overflow:hidden;
+            text-align:center; text-decoration:none; color:#333; font-size:16px;}
+#skipNav a:hover,#skipNav a:focus,#skipNav a:active
+{display:block;height:auto;padding:10px 0;background:#f2f2f2;}
+
+/* 헤더공통 영역 */
+#wrap{overflow: hidden}
+
+#headerArea{width: 100%; background:rgba(255,255,255,.8);position: fixed;left: 0;top: 0;
+            z-index: 100}
+#headerArea .headerInner{width: 1100px;margin: 0 auto;}
+#headerArea .logo{float: left;margin: 65px 0 40px 55px}
+#headerArea .logo a{display: block;width: 155px;height:51px;background:url(../images/logo.png);
+                    text-indent: -999px;overflow: hidden}
+#headerArea .headerRight{width: 890px;float: right}
+
+#headerArea .topMenu{overflow: hidden; margin: 20px 0 30px 718px;}
+#headerArea .topMenu ul{overflow: hidden;}
+#headerArea .topMenu ul li{color: #666;float:left;font-size: 12px}
+#headerArea .topMenu ul li a{color: #666}
+#headerArea .topMenu ul li:nth-child(1){float:left;margin-right:13px}
+
+#gnb{width:890px;padding-top:15px;} 
+
+#gnb .dropdownmenu{float:left;}
+#gnb .dropdownmenu li.menu{position:relative;float:left;width:178px;height:35px;}
+#gnb .dropdownmenu li h3{position:relative;width:178px;height:20px; overflow:hidden}
+
+#gnb .dropdownmenu li a.depth1{position:absolute;
+    text-indent:-999px;display:block;width:166px;height:39px;}
+#gnb .dropdownmenu .m1 a.depth1{
+        background:url(../images/m1.png) 0 0 no-repeat;}
+#gnb .dropdownmenu .m2 a.depth1{
+        background:url(../images/m2.png) 0 0 no-repeat;}
+#gnb .dropdownmenu .m3 a.depth1{
+        background:url(../images/m3.png) 0 0 no-repeat;}
+#gnb .dropdownmenu .m4 a.depth1{ 
+        background:url(../images/m4.png) 0 0 no-repeat;}
+#gnb .dropdownmenu .m5 a.depth1{
+        background:url(../images/m5.png) 0 0 no-repeat;}
+
+#gnb .dropdownmenu li ul{width:178px;height:170px;position:absolute;
+        top:35px;left:0;padding:15px 0;
+        line-height:1.5em; display: none;}
+
+#gnb .dropdownmenu li ul li{font-size: 14px;text-align:center;font-weight:bold}
+#gnb .dropdownmenu li ul li a{;padding: 5px 0;color:#444;text-decoration:none;display: block;transition: all .5s}
+#gnb .dropdownmenu li ul li a:hover{color:#64a831;}
+
+/* 푸터공통 영역 */
+
+/*탑버튼*/
+.topMove{display:none; width: 44px;height: 40px; background:#f38300; border-radius:22px;position: fixed; left:50%; margin-left:600px;bottom:250px;color:#fff;text-align: center;font-size: 13px;padding-top: 4px;}
+.topMove span{font-size: 11px;}
+
+#footerArea{position: relative;height: 195px; background: #999 url(../images/bar.jpg) repeat-x;}
+
+#footerArea .footerInner{position: relative;width: 1100px;margin: 0 auto;overflow: hidden;}
+#footerArea .footerInner img{width: 125px;float: left;margin: 70px 25px 63px 55px}
+
+
+#footerArea .footerTop{padding:7px 0 0 55px;}
+#footerArea .footerTop a{color: #fff;font-size: 12px;font-weight: bold;margin-right: 10px}
+
+#footerArea .footerBottom{margin: 60px 0 0 0 ;color: #fff;font-size: 14px;line-height: 1.5em}
+#footerArea .footerBottom address {font-style: normal}
+#footerArea .footerBottom span{font-weight: bold}
+
+#footerArea .sns{width: 130px;position: absolute;top:100px;right: 0}
+#footerArea .sns li a{font-size: 25px;color: #fff;float: left;margin-left: 20px}

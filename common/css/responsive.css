@@ -1,0 +1,280 @@
+@charset "utf-8";
+/*
+ * 푸드머스 반응형 보완 (2026)
+ * 2019년 원본 CSS는 그대로 두고, 이 파일을 마지막에 읽어 덮어쓴다.
+ * 1100px 이상에서는 아무것도 바꾸지 않는다(원본 모습 유지).
+ *   1099px 이하: 고정폭 해제, 햄버거 메뉴(이미지 메뉴가 890px 필요)
+ *   767px 이하 : 칸을 위아래로 쌓기
+ */
+
+.nav-toggle{display:none}
+
+@media (max-width:1099px){
+  html,body{overflow-x:hidden}
+  img{max-width:100%;height:auto}
+
+  /* 머리말 */
+  #headerArea,#headerArea[style]{height:auto !important}
+  #headerArea .headerInner{width:auto;padding:0 20px;position:relative;overflow:hidden}
+  #headerArea .logo{margin:18px 0}
+  #headerArea .headerRight{width:auto;float:none}
+  #headerArea .topMenu{position:absolute;top:8px;right:76px;margin:0}
+
+  .nav-toggle{display:block;position:absolute;top:18px;right:20px;width:48px;height:48px;
+    border:0;background:transparent;cursor:pointer;padding:12px}
+  .nav-toggle span,.nav-toggle span:before,.nav-toggle span:after{display:block;width:24px;height:2px;
+    background:#333;position:relative;content:"";transition:transform .2s}
+  .nav-toggle span:before{position:absolute;top:-8px}
+  .nav-toggle span:after{position:absolute;top:8px}
+  .nav-open .nav-toggle span{background:transparent}
+  .nav-open .nav-toggle span:before{top:0;transform:rotate(45deg)}
+  .nav-open .nav-toggle span:after{top:0;transform:rotate(-45deg)}
+  .nav-toggle:focus-visible{outline:2px solid #64a831;outline-offset:2px}
+
+  #gnb{display:none;width:auto;clear:both;padding:0 0 16px}
+  .nav-open #gnb{display:block}
+  #gnb .dropdownmenu{float:none}
+  #gnb .dropdownmenu li.menu{float:none;width:auto;height:auto;border-top:1px solid #e5e5e5}
+  #gnb .dropdownmenu li h3{width:auto;height:auto;overflow:visible}
+  #gnb .dropdownmenu li a.depth1,#gnb .dropdownmenu li a.depth1[style]{position:static;text-indent:0;width:auto;height:auto;
+    background:none !important;padding:14px 0 6px;font-family:'Nanum Gothic',sans-serif;font-weight:bold;color:#64a831;top:auto !important}
+  #gnb .dropdownmenu li ul,#gnb .dropdownmenu li ul[style]{display:flex !important;flex-wrap:wrap;gap:0 18px;position:static;
+    width:auto;height:auto;padding:0 0 10px}
+  #gnb .dropdownmenu li ul li{text-align:left;font-weight:normal}
+  #gnb .dropdownmenu li ul li a{padding:6px 0}
+  .is-disabled{color:#aaa !important;cursor:default}
+
+  .topMove{left:auto;right:16px;margin-left:0;bottom:24px}
+
+  /* 꼬리말 */
+  #footerArea{height:auto;padding-bottom:24px;background-size:auto}
+  #footerArea .footerInner{width:auto;padding:0 20px}
+  #footerArea .footerInner img{margin:30px 20px 10px 0}
+  #footerArea .footerTop{padding:7px 0 0}
+  #footerArea .footerBottom{margin:24px 0 0;overflow:hidden}
+  #footerArea .sns{position:static;width:auto;clear:both;overflow:hidden;padding-top:12px}
+  #footerArea .sns li a{margin:0 16px 0 0}
+
+  /* 메인: 비주얼 슬라이드 (move.js가 슬라이드 폭을 읽어 움직인다) */
+  .visquickal{width:100%;left:0;margin-left:0;overflow:hidden}
+  .gallery{width:400%;height:auto}
+  .gallery ul{overflow:hidden}
+  .gallery ul li{width:25%}
+  .gallery ul li img{width:100%;max-width:none;height:clamp(300px,62vw,800px);object-fit:cover}
+  .dock{top:auto;bottom:24px;left:50%;margin-left:0;transform:translateX(-50%);width:auto}
+
+  /* 메인 본문 */
+  #content .vision .visionInner,
+  #content .product,
+  #content .community .communityInner,
+  #content .quickMenu{width:auto;padding:0 20px}
+  #content .vision .missionBox,#content .vision .visionBox{width:calc(50% - 15px);margin:0 0 60px;background-size:cover;background-position:center}
+  #content .vision .missionBox{margin-right:30px}
+  #content .vision .missionBox:hover,#content .vision .visionBox:hover{background-size:cover;background-position:center}
+  #content .vision .missionBox:after{left:50%;margin-left:-6px}
+  #content .vision .visionBox:after{right:auto;left:50%;margin-left:-6px}
+
+  #content .brand1 dl{margin:120px 40px 0 20px}
+  #content .brand1,#content .brand2{background-size:cover;background-position:center}
+  #content .brand .plus{right:40px}
+
+  #content .product ul{margin-left:0}
+  #content .product .contlist{display:none;grid-template-columns:repeat(4,1fr);gap:15px}
+  #content .product .contlist[style*="block"]{display:grid !important}
+  #content .product .contlist li{width:auto;margin:0;float:none}
+  #content .product li img{width:100%}
+  #content .product .productType{margin:30px 0 0;display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
+  #content .product .productType a{margin:0}
+
+  #content .sns,#content .news{width:auto;float:none}
+  #content .sns{display:flex;flex-wrap:wrap;gap:20px}
+  #content .sns .index{width:100%;margin:50px 0 0}
+  #content .sns dl,#content .sns .twitter{width:auto;flex:1 1 240px;margin:0}
+  #content .news .newsBox{width:auto}
+  #content .news .newsTop:after{width:auto;right:20px}
+
+  /* 서브 공통 */
+  .visual{width:100%;left:0;margin-left:0;margin-top:87px;overflow:hidden}
+  .visual img{width:100%;max-width:none;height:clamp(200px,30vw,400px);object-fit:cover}
+  .subNavBox{width:auto;margin:0 20px}
+  .subNavBox .subNav{width:100%}
+  .subNavBox h3{left:0;right:0;margin-left:0;text-align:center}
+  .subNavBox .subNav li a{padding:20px 8px}
+  .titleArea h2:after{left:50%;margin-left:-20px}
+  #content{width:auto;padding:0 20px}
+  table{max-width:100%}
+  iframe{max-width:100%}
+}
+
+@media (max-width:767px){
+  body,input,textarea,select,button,table{font-size:14px}
+  #headerArea .topMenu{display:none}
+  .visual{margin-top:87px}
+  .subNavBox h3{font-size:26px;top:-110px}
+  .subNavBox .subNav{position:relative;top:-30px}
+  .subNavBox .subNav li{width:50%;font-size:15px}
+  .subNavBox .subNav li a{padding:14px 6px}
+  .titleArea{margin-top:20px}
+  .titleArea h2{font-size:30px;margin-top:60px}
+  .titleArea h2:after{top:50px}
+
+  #content .vision .index,#content .product .index{margin:60px 0 30px}
+  #content .vision .missionBox,#content .vision .visionBox{width:100%;float:none;margin:0 0 20px;height:360px}
+  #content .vision dl{margin-top:130px}
+  #content .vision dt{font-size:30px;margin-bottom:24px}
+
+  #content .brand1,#content .brand2{width:100%;float:none;height:auto;padding:60px 0}
+  #content .brand1 dl,#content .brand2 dl{margin:0 24px;text-align:left}
+  #content .brand .plus{top:24px;right:24px}
+
+  #content .product .contlist{grid-template-columns:repeat(2,1fr)}
+  #content .product .contlist li{height:auto}
+
+  #content .news .newsTop img{float:none;margin:0 0 10px}
+  #content .news .newsTop:after{display:none}
+  #content .news .newsBox{height:auto;padding-bottom:16px}
+  #content .news .newsBox .more{top:20px}
+
+  #content .quickMenu ul li{width:50%;margin:30px 0}
+
+  #footerArea .footerInner img{float:none;display:block}
+}
+
+/* ---------- 서브 페이지 본문 ---------- */
+@media (max-width:1099px){
+  .contentArea img{max-width:100%;height:auto}
+  .all{right:0}
+
+  /* 회사소개 > CEO 인사말 */
+  .contentArea .box.box1,.contentArea .box.box2{overflow:hidden}
+  .contentArea .box.box1 img,.contentArea .box.box2 img{width:calc(100% - 470px);max-width:none}
+  .contentArea .box.box1 .text,.contentArea .box.box2 .text,
+  .contentArea .box.box1 .text h3,.contentArea .box.box2 .text h3{width:430px}
+  .contentArea .box.box1 .text{margin-right:0}
+  .contentArea .box.box2 .text{margin-right:0}
+
+  /* 회사소개 > MISSION & VISION */
+  .contentArea .depth li:nth-child(1) a{margin-left:calc(50% - 210px)}
+  .contentArea .depth li:nth-child(2) a{margin-right:calc(50% - 210px)}
+  .contentArea .depth1 .mission img{width:45%}
+  .contentArea .depth1 .vision .text{width:calc(55% - 30px)}
+  .contentArea .depth1 .vision img{max-width:45%}
+  .contentArea .depth2 .box1{background-size:cover}
+  .contentArea .depth2 .box1 dl{width:25%}
+  .contentArea .depth2 .box2{margin-left:0}
+
+  /* 회사소개 > HISTORY */
+  .contentArea .skipMenu{width:auto;max-width:630px}
+  .contentArea .skipMenu li{width:33.333%}
+  .contentArea .history{background:none;border-left:2px solid #64a831;padding-left:24px}
+  .contentArea .historyText{padding-top:0}
+  .contentArea .historyText dl,.contentArea .historyText dl:nth-child(n){margin:0 0 30px !important;text-align:left !important;padding-top:0 !important}
+  .contentArea .historyText .right,.contentArea .historyText .left{margin:0}
+
+  /* 회사소개 > 오시는 길 */
+  .contentArea table{width:100%}
+  #map{width:100% !important}
+
+  /* 브랜드소개 */
+  .contentArea h3{background-position:center 0}
+  .contentArea .brandStory .skipMenu,.contentArea .brandStory .depth{padding-left:0;display:flex;justify-content:center}
+  .contentArea .brandStory .skipMenu li,.contentArea .brandStory .depth li{width:auto;float:none;padding:20px 16px}
+  .contentArea .brandStory .story1 ul{margin-left:0;display:flex;gap:20px}
+  .contentArea .brandStory .story1 li{width:auto;flex:1;margin-right:0;float:none}
+  .contentArea .brandStory .story2Box{display:flex;flex-wrap:wrap;gap:0 30px}
+  .contentArea .brandStory .story2Box>li{width:calc(50% - 15px);margin:0 0 50px;float:none}
+  .contentArea .brandStory .story2Box>li:nth-child(2){height:auto}
+  .contentArea .brand{padding:40px}
+  .contentArea .brand img{margin-left:auto;margin-right:auto;display:block}
+  .contentArea .brand dl .box1,.contentArea .brand dl .box2{width:48%}
+  .contentArea .story1 dt{width:auto;max-width:370px}
+  .contentArea .story2 .brandLogo{padding:30px}
+  .contentArea .story2 .brandLogo dd .colorBox .color1,
+  .contentArea .story2 .brandLogo dd .colorBox .color2{width:auto;float:none;margin:0 0 20px}
+
+  /* 제품소개 */
+  .contentArea > ul:not([class]) > li{width:calc(50% - 15px)}
+  .contentArea > ul:not([class]) > li:nth-child(3n){margin-right:30px}
+  .contentArea > ul:not([class]) > li:nth-child(2n){margin-right:0}
+  .contentArea > ul:not([class]) dl{width:100%}
+
+  /* 고객서비스 > FAQ */
+  .faq{width:auto}
+
+  /* 고객서비스 > CS센터안내 */
+  .centerService{margin:0 0 60px;height:auto;background:none}
+  .centerService ol{margin:0;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+  .centerService li,.centerService li:nth-child(n){float:none;margin:0 !important;padding:10px 14px;border:1px solid #64a831;border-radius:20px}
+  .centerService li:nth-child(even){border:0;padding:10px 0}
+  .centerService p{margin:20px 0 0;text-align:center}
+  .serviceBox{margin:0}
+  .serviceBox .service5 table{width:100%}
+
+  /* 커뮤니티 > SNS */
+  .sns{padding:0}
+  .sns1{width:calc(50% - 10px);box-sizing:border-box;margin:0 20px 20px 0;height:auto}
+  .sns1:nth-child(2n){margin-right:0}
+  .sns dt,dt{width:auto}
+  .ig dd{width:auto}
+}
+
+@media (max-width:767px){
+  .contentArea .box.box1 img,.contentArea .box.box2 img,
+  .contentArea .box.box1 .text,.contentArea .box.box2 .text{float:none;width:100%;margin:0 0 20px}
+  .contentArea .box.box1 .text h3,.contentArea .box.box2 .text h3{width:auto}
+  .contentArea .box.box2 .text{text-align:left}
+  .contentArea .box.box1,.contentArea .box.box2{margin:60px 0}
+
+  .contentArea .depth li{width:50%;float:left}
+  .contentArea .depth li:nth-child(1) a,.contentArea .depth li:nth-child(2) a{margin:0;width:auto;float:none}
+  .contentArea .depth1 .mission img,.contentArea .depth1 .vision .text,.contentArea .depth1 .vision img{float:none;width:100%;max-width:100%;margin:0 0 20px}
+  .contentArea .depth1 .vision .text{text-align:left}
+  .contentArea .depth1 .text h3{font-size:32px}
+  .contentArea .depth2 p{font-size:19px;margin-bottom:40px}
+  .contentArea .depth2 .box1{background:#f5f5f5}
+  .contentArea .depth2 .box1 dl{width:50%;padding:20px 0}
+  .contentArea .depth2 .box2 dt{float:none;margin:0 auto 20px}
+  .contentArea .subTitle p:nth-child(2){font-size:20px}
+
+  .contentArea .skipMenu li{font-size:16px}
+
+  .contentArea .brandStory .skipMenu li,.contentArea .brandStory .depth li{font-size:16px;padding:14px 8px}
+  .contentArea .brandStory .story1 ul{flex-direction:column}
+  .contentArea .brandStory .story2Box>li{width:100%}
+  .contentArea .brandStory .story2>p:nth-of-type(1){margin-top:80px}
+  .contentArea .brand{padding:24px}
+  .contentArea .brand img{float:none;margin:0 auto 20px}
+  .contentArea .brand dl .box1,.contentArea .brand dl .box2{width:100%;float:none}
+  .contentArea .brandStory .story3 .brand1,.contentArea .brandStory .story3 .brand2{padding:24px}
+  .contentArea .brandStory .story3 .brand1 img,.contentArea .brandStory .story3 .brand2 img{float:none;padding:0 0 16px}
+  .contentArea .brandStory .story3 dl{margin-left:0}
+  .contentArea .story2 .brandLogo img{float:none;margin:0 0 20px}
+
+  .contentArea > ul:not([class]){padding:0}
+  .contentArea > ul:not([class]) > li,.contentArea > ul:not([class]) > li:nth-child(n){width:100%;margin:20px 0 0}
+
+  .faq .q{height:auto;padding:24px 10px 16px 64px;font-size:17px;background-position:60px 100%,10px center}
+  .faq .a{padding:0 10px 24px 64px;background-position:10px 0}
+
+  .serviceBox .service5 table td{padding:10px 12px}
+  .serviceBox .service5 table th{padding:10px 6px}
+
+  .sns1,.sns1:nth-child(n){width:100%;margin:0 0 20px}
+  .contentArea table th{width:28%}
+  .contentArea table td{padding-left:12px}
+  #map{height:360px !important}
+}
+
+/* 메인 안내 팝업 */
+@media (max-width:767px){
+  #showimage{left:10px !important;width:auto !important;max-width:322px;right:10px}
+  #showimage img{width:100%}
+}
+
+/* 포트폴리오 홈으로 돌아가는 버튼 (2026 추가) */
+.to-portfolio{position:fixed;left:16px;bottom:16px;z-index:99999;display:inline-block;padding:10px 16px;border-radius:999px;
+  background:#111;color:#fff !important;border:1px solid rgba(255,255,255,.18);box-shadow:0 4px 16px rgba(0,0,0,.25);
+  font:700 12px/1 -apple-system,BlinkMacSystemFont,"Malgun Gothic",sans-serif;letter-spacing:.08em;text-decoration:none !important}
+.to-portfolio:hover{background:#2fb34a}
+body{padding-bottom:64px} /* 버튼이 맨 아래 내용을 가리지 않게 */
+.to-portfolio:focus-visible{outline:3px solid #2fb34a;outline-offset:3px}
