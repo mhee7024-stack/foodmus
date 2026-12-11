@@ -1,0 +1,23 @@
+#headerArea{border-bottom: 1px solid #ddd}
+
+/* 타이틀문구 */
+.titleArea{margin:70px 0 15px;text-align: center;border-bottom:15px solid rgba(102,183,33,.1);padding-bottom:20px}
+.titleArea h3{font-family: 'Nanum Gothic', sans-serif;font-size: 21px;margin-bottom:8px;color: #64a831}
+.titleArea>p{line-height: 1.5em}
+
+/* 왜바른선일까요 */
+.brandTop{background: #eee;padding: 20px;overflow: hidden;margin:30px 0 30px 0;text-align: justify}
+.brandTop img{width: 30%;float: left;margin-right:3%;margin-top: 20px}
+.brandTop dt{font-weight: bold;margin-bottom: 5px}
+.brandTop dd{padding-left: 33%;font-size: .95em;line-height: 1.5em}
+
+/* 탄생이야기 */
+.story1 p{font-family: 'Nanum Gothic', sans-serif;font-size:1.2em;text-align: center;line-height: 1.5em;margin-bottom: 20px}
+
+.story ul{overflow: hidden;width: 100%;margin: 0 auto;padding: 2%;margin-bottom: 50px}
+.story1 li{width: 44%;float: left;margin: 2%}
+.story1 li:nth-of-type(2){margin-right: 0}
+
+.story1 img{padding-bottom: 6%;border-bottom: 1px solid #ccc;margin-bottom: 6%;width: 100%}
+.story1 dt{text-align: center;font-weight: bold;margin-bottom: 2%}
+.story1 dd{line-height: 2em;margin:0 2%;font-size: .95em;text-align:justify}

@@ -1,0 +1,25 @@
+#headerArea{border-bottom: 1px solid #ddd}
+
+/* 타이틀문구 */
+.titleArea{margin:70px 0 15px;text-align: center;border-bottom:15px solid rgba(102,183,33,.1);padding-bottom:20px}
+.titleArea h3{font-family: 'Nanum Gothic', sans-serif;font-size: 21px;margin-bottom:8px;color: #64a831}
+.titleArea>p{line-height: 1.5em}
+
+/*탭*/
+.tabs{overflow: hidden;margin:0 auto;width: 241px}
+.tabs>a{color: #bbb; border-bottom:1px solid #bbb;border-top:1px solid #bbb;padding: 5px;font-size: 20px;font-family: 'Nanum Gothic', sans-serif;display: block;width: 80px;text-align: center;float: left;margin: 15px}
+
+/* 탭메뉴 활성화 css */
+a.active{color:#64a831;border-bottom:1px solid #64a831;border-top:1px solid #64a831;}
+
+.content-slide{margin: 0 4% 60px;line-height: 1.5em;}
+
+.page1{overflow: hidden;text-align:justify;margin-top: 20px}
+.page1 dt{font-weight: bold;text-align:center;margin-bottom: 15px}
+.page1 dd p{margin-left: 2%;font-size:.95em;padding-left:41% }
+.page1 dd img{width:40%;float: left;}
+
+.page2{overflow: hidden;text-align:justify;margin-top: 20px}
+.page2 dt{font-weight: bold;text-align:center;margin-bottom: 15px}
+.page2 dd p{margin-left: 2%;font-size:.95em;padding-left:41% }
+.page2 dd img{width:40%;float: left;}

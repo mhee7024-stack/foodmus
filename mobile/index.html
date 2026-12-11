@@ -1,0 +1,151 @@
+<!DOCTYPE HTML>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<meta name="apple-mobile-web-app-capable" content="yes">
+
+<title>푸드머스 모바일</title>
+
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.9.0/css/all.css" crossorigin="anonymous">
+<link rel="apple-touch-icon-precomposed" href="app_icon.png">
+<link rel="apple-touch-startup-image" href="startup.png">
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/flexslider.css">
+
+<script src="js/jquery-1.8.3.min.js"></script>
+<script src="js/jquery-migrate-1.4.1.min.js"></script>
+<script src="js/nav.js"></script>
+<script defer src="js/jquery.flexslider.js"></script>
+<script>
+    $(window).load(function(){
+      $('.flexslider').flexslider({
+        animation: "slide"
+      });
+    });
+  </script>
+<script src="js/prefixfree.min.js"></script>
+<script>
+  // <![CDATA[
+  try {
+   window.addEventListener('load', function(){
+    setTimeout(scrollTo, 0, 0, 1); 
+   }, false);
+  } 
+  catch(e) {}
+  // ]]>
+ </script>
+
+    <link rel="stylesheet" href="css/fix-2026.css">
+</head>
+
+<body>
+  <div id="skipNav">
+     <a href="#content">본문 바로가기</a>
+     <a href="#gnb">글로벌 네비게이션 바로가기</a>
+  </div>
+  <div id="wrap">
+   <div class="box"></div>
+    <!--헤더 부분--> 
+      <header id="headerArea">
+          <h1 class="logo"><a href="index.html">푸드머스 로고</a></h1>
+    <!--팝업네비 열기버튼-->
+         <a href="#" class="btn"><i class="fa fa-bars" aria-hidden="true"></i></a>
+    <!--팝업네비 부분-->
+          <nav id="gnb">
+              <h2 class="hidden">글로벌네비게이션영역</h2>
+              <div class="navLogo"><a href="index.html"><img src="images/navLogo_x2.png" alt=""></a></div>
+              <ul>
+                  <li class="depth1">
+                      <a href="#">회사소개<span><i class="fas fa-chevron-down"></i></span></a>
+                          <ul>
+                              <li><a href="sub1_1.html">MISSION &amp; VISION</a></li>
+                              <li><a href="sub1_2.html">오시는길</a></li>
+                          </ul>
+                      
+                  </li>
+                  <li class="depth1">
+                      <a href="#">브랜드소개<span><i class="fas fa-chevron-down"></i></span></a>
+                          <ul>
+                              <li><a href="sub2_1.html">바른선(選)</a></li>
+                              <li><a href="sub2_2.html">풀무원</a></li>
+                          </ul> 
+                  </li>
+                  <li class="depth1">
+                      <a href="#">제품소개<span><i class="fas fa-chevron-down"></i></span></a>
+                          <ul>
+                              <li><a href="sub3_1.html">음료</a></li>
+                              <li><a href="sub3_2.html">과일과채</a></li>
+                          </ul>
+                  </li>
+                  <li class="depth1 last">
+                      <a href="#">고객서비스<span><i class="fas fa-chevron-down"></i></span></a>
+                          <ul>
+                              <li><a href="sub4_1.html">FAQ</a></li>
+                              <li><a href="sub4_2.html">CS센터안내</a></li>
+                          </ul>
+                  </li>
+              </ul>
+              <a class="mclose" href="#"><i class="fas fa-times"></i></a>
+          </nav>
+      </header>
+    <!--비주얼 부분-->
+      <div class="flexslider">
+          <ul class="slides">
+            <li><img src="images/main1_x2.png" alt=""></li>
+            <li><img src="images/main2_x2.png" alt="Answer of it-FOODMERCE"></li>
+            <li><img src="images/main3_x2.png" alt=""></li>
+          </ul>
+      </div>
+    <!--본문 부분--> 
+      <article id="cotent">
+          <h2 class="hidden">본문콘텐츠영역</h2>
+    <!--제품소개 부분-->     
+          <div class="product">
+              <a href="sub3_1.html"><img src="images/product_x2.png" alt="제품소개 믿고 선택할 수 있는 푸드머스"></a>
+          </div>
+    <!--브랜드 부분-->
+          <ul class="brandArea">
+              <li class="brand b1"><a href="sub2_1.html"><img src="images/brand1_x2.png" alt="바른선 엄마 마음으로만든 단체급식 전문브랜드입니다"></a></li>
+              <li class="brand b2"><a href="sub2_2.html"><img src="images/brand2_x2.png" alt="풀무원 고객 한 명, 한 명을 생각하며 제품을 만들어갑니다"></a></li>
+          </ul>
+    <!--퀵메뉴 부분-->
+          <ul class="quickMenu">
+              <li class="quick q1"><a href=sub1_1.html><img src="images/q1_x2.png" alt=""><span>회사비전</span></a></li>
+              <li class="quick q2"><a href="sub4_1.html"><img src="images/q2_x2.png" alt=""><span>FAQ</span></a></li>
+              <li class="quick q3"><a href="sub4_2.html"><img src="images/q3_x2.png" alt=""><span>CS센터안내</span></a></li>
+              <li class="quick q4"><a href="sub1_2.html"><img src="images/q4_x2.png" alt=""><span>오시는길</span></a></li>
+          </ul>
+    <!--sns 부분-->
+        <div class="sns">
+          <ul class="snsImg">
+              <li><a href="https://twitter.com/pulmuonelove?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Eprofile%3Apulmuonelove%7Ctwgr%5E393039363b74776565745f6d65646961&ref_url=http%3A%2F%2F127.0.0.1%3A52164%2Fsub5%2Fsub5_2.html"><img src="images/snstwt_x2.png" alt=""><span>Twitter</span></a></li>
+              <li><a href="https://www.facebook.com/pulmuonelove/"><img src="images/snsfb_x2.png" alt=""><span>Face book</span></a></li>
+              <li><a href="https://www.instagram.com/pulmuone/?utm_source=ig_embed"><img src="images/snsist_x2.png" alt=""><span>Instagram</span></a></li>
+          </ul>
+          <div class="snsTxt">
+            <a href=""><span>SNS</span><br>+바로가기</a>  
+          </div>
+        </div>
+      </article>
+    <!--푸터 부분-->   
+      <footer class="footerArea">
+          <ul class="footerTop">
+              <li><a href="#">이용안내</a></li>
+              <li><a href="../index.html?pc=1">PC버전</a></li>
+              <li><a href="#">TOP</a></li>
+          </ul>
+          <div class="footerBottom">
+              <img src="images/footerx2.png" alt="">
+              사업자등록번호 120-86-03023<br>
+              주소 서울특별시 강남구 수서동 724번지 로즈데일오피스텔 3층, 8층<br>
+              대표전화 02-2140-2800<br>
+              Copyright &copy; 2009 Foodmerce. All rights reserved.
+          </div>
+      </footer>
+  
+ </div>
+<a class="to-portfolio" href="/" aria-label="박민희 포트폴리오 홈으로">&larr; PORTFOLIO</a>
+</body>
+</html>

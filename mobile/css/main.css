@@ -1,0 +1,32 @@
+/* CSS Document */
+
+
+/* 제품소개 */
+.product{box-shadow: 0 1px 5px 1px rgba(0,0,0,.2)}
+.product img{width: 100%}
+
+/* 브랜드 */
+.brandArea{margin:5px; overflow:hidden}
+.brand{float: left;width:50%;}
+.brand img{width:100%;}
+.brand a{display: block;margin: 5px}
+
+/* 퀵메뉴 */
+.quickMenu{margin:20px;overflow:hidden}
+.quick{float: left;width:25%;text-align: center}
+.quick img{width:100%}
+.quick a{display: block;margin: 10%}
+.quick span{display: block;margin-top:12px;color:#64a831;font-family: 'Nanum Gothic', sans-serif;}
+
+/* sns */
+.sns{overflow:hidden;margin: 10px 15px 30px}
+
+.snsImg{width: 70%;overflow: hidden;float: left}
+.snsImg li{float: left;width: 33.33%;text-align:center}
+.snsImg li img{width:100%}
+.snsImg li a{display: block;margin: 5%}
+.snsImg li span{color: #777;display: block;font-size: 1em;margin-top:10px;}
+
+.snsTxt{text-align: right}
+.snsTxt a{font-family: 'Nanum Gothic', sans-serif;font-size: 1.2em}
+.snsTxt span{color:#64a831}

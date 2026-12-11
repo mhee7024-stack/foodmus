@@ -1,0 +1,18 @@
+#headerArea{border-bottom: 1px solid #ddd}
+
+/* 타이틀문구 */
+.titleArea{margin:70px 0 15px;text-align: center;border-bottom:15px solid rgba(102,183,33,.1);padding-bottom:20px}
+.titleArea h3{font-family: 'Nanum Gothic', sans-serif;font-size: 21px;margin-bottom:8px;color: #64a831}
+.titleArea>p{line-height: 1.5em}
+
+/* 지도 */
+#map{width:90%;height:300px;margin: 0 auto;margin-bottom: 25px;margin-top: 40px}
+
+/* 주소부분 */
+.mapText{overflow: hidden;width: 90%;margin: 0 auto}
+table{margin-bottom: 50px;width: 100%}
+table caption{font-size: 0px;font-family: 'Nanum Gothic', sans-serif;color: #64a831;margin-bottom: 30px}
+table td,table th{border:1px solid #ccc;padding: 5px 0 }
+table th{width: 20%; border-left:none;font-family: 'Nanum Gothic', sans-serif;}
+table td{text-align: left; padding-left: 3%; line-height: 2em; border-right:none;font-size: .95em}
+table{border-top: 2px solid #64a831; border-bottom: 2px solid #64a831}

@@ -1,0 +1,20 @@
+#headerArea{border-bottom: 1px solid #ddd}
+
+/* 타이틀문구 */
+.titleArea{margin:70px 0 30px;text-align: center;border-bottom:15px solid rgba(102,183,33,.1);padding-bottom:20px}
+.titleArea h3{font-family: 'Nanum Gothic', sans-serif;font-size: 21px;margin-bottom:8px;color: #64a831}
+.titleArea>p{line-height: 1.5em}
+
+/* 서비스 */
+.serviceBox{width: 90%;margin-left: 5%}
+.serviceBox h3{font-weight: bold; color: #fff;padding: 5px;width: 150px;background:#64a831;margin-bottom: 10px}
+.serviceBox p{line-height: 1.5em;margin-bottom: 25px;padding-left: 2%;font-size: .95em}
+.serviceBox p span{color: #b46b30}
+
+/* 테이블 */
+.serviceBox .service5{margin-bottom: 60px}
+.serviceBox .service5 table{width:100%;border-top: 2px solid #64a831; border-bottom: 2px solid #64a831}
+.serviceBox .service5 table th,table td{border:1px solid #ccc;}
+.serviceBox .service5 table th{color: #64a831;border-left:none;background: rgba(100,168,49,.1);font-size: .96em}
+.serviceBox .service5 table td{padding: 8px 2%;line-height: 1.5em;border-right:none;font-size: .95em}
+.serviceBox .service5 table td li{color: #999}
