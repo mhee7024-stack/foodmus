@@ -1,0 +1,40 @@
+/* HISYORY 본문 */
+
+
+/*바로가기*/
+.contentArea .skipMenu{margin: 0 auto;position: relative;width: 630px;overflow: hidden;border-top: 1px solid #64a831;border-bottom: 1px solid #64a831;
+    margin-bottom: 90px;margin-top: 70px}
+.contentArea .skipMenu li {font-family: 'Roboto', sans-serif;font-size: 20px;float: left;width: 210px;text-align: center;}
+.contentArea .skipMenu li a{padding: 10px 0;display: block;color: #666}
+.contentArea .skipMenu li a:hover{color: #64a831;
+                                background: url(../images/sub3/hover.jpg) 0px 37px no-repeat;}
+
+/*슬로건*/
+.contentArea .subTitle{margin-bottom: 40px}
+.contentArea .subTitle p{text-align: center;font-family: 'Nanum Myeongjo', serif;}
+.contentArea .subTitle p:nth-child(1){font-size: 20px;margin-bottom:20px}
+.contentArea .subTitle p:nth-child(2){font-size: 30px}
+.contentArea .subTitle p span{color: #f38300}
+
+/*연혁*/
+.contentArea .history{background: url(../images/sub3/history_back.jpg) 237px 0 no-repeat;margin-bottom: 200px}
+.contentArea .historyText dl:nth-child(1){margin-left: 590px}
+.contentArea .historyText dl:nth-child(2){text-align: right;margin-right: 590px;}
+.contentArea .historyText dl:nth-child(3){margin-left: 590px;padding-top: 5px}
+.contentArea .historyText dl:nth-child(4){text-align: right;margin-right: 590px;}
+.contentArea .historyText dl:nth-child(5){margin-left: 590px;margin-top: -15px}
+.contentArea .historyText dl:nth-child(6){text-align: right;margin-right: 590px;margin-top: -7px}
+.contentArea .historyText dl:nth-child(7){margin-left: 590px;margin-top: -4px}
+.contentArea .historyText dl:nth-child(8){text-align: right;margin-right: 590px;}
+.contentArea .historyText dl:nth-child(9){margin-left: 590px;margin-top: -10px}
+.contentArea .historyText dl:nth-child(10){text-align: right;margin-right: 590px;margin-top:3px}
+
+
+.contentArea .historyText{padding-top: 138px;}
+.contentArea .historyText dt
+{font-family: 'Roboto', sans-serif;font-size:30px;color:#64a831;border-bottom: 2px solid #64a831;padding-bottom: 2px;margin-bottom: 20px;}
+
+.contentArea .historyText .right{margin-right:440px}
+.contentArea .historyText .left{margin-left:439px}
+
+.contentArea .historyText dd{color: #666;margin-bottom: 16px}

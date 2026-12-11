@@ -1,0 +1,38 @@
+/* 고객 CS센터안내 본문 */
+
+/* 서브타이틀 */
+.subTitle{margin: 70px 0}
+.subTitle dt p{text-align: center;font-family: 'Nanum Gothic', sans-serif;}
+.subTitle dt p:nth-child(1){font-size:18px;color: #666;margin-bottom: 20px}
+.subTitle dt p:nth-child(2){font-size:25px;color: #64a831;margin-bottom: 30px}
+.subTitle dd{text-align: center;line-height: 1.5em}
+
+/* 센터서비스순서 */
+.centerService{margin:0 150px 100px 150px;height: 156px;background: url(../images/sub3/list.jpg) no-repeat}
+.centerService ol{overflow: hidden;margin-left: 20px}
+.centerService li{float: left;text-align: center}
+
+.centerService li:nth-child(odd){font-weight: bold;font-size: 18px}
+.centerService li:nth-child(even){font-size: 14px}
+
+.centerService li:nth-child(1){margin-top: 41px}
+.centerService li:nth-child(2){margin:60px 0 0 60px}
+.centerService li:nth-child(3){margin:75px 0 0 135px}
+.centerService li:nth-child(4){margin:60px 0 0 97px}
+.centerService li:nth-child(5){margin: 41px 0 0 40px}
+
+.centerService p{margin: 42px 0 0 320px;font-weight: bold;font-size: 18px}
+
+/* 서비스 */
+.serviceBox{margin: 0 150px}
+.serviceBox h3{;font-weight: bold; color: #fff;font-size: 18px;padding: 10px;width: 220px;background:#64a831;margin-bottom: 20px}
+.serviceBox p{line-height: 1.5em;margin-bottom: 50px;padding-left: 10px}
+.serviceBox p span{color: #b46b30}
+
+/* 테이블 */
+.serviceBox .service5{margin-bottom: 150px}
+.serviceBox .service5 table{width:800px;border-top: 2px solid #64a831; border-bottom: 2px solid #64a831}
+.serviceBox .service5 table th,table td{border:1px solid #ccc;}
+.serviceBox .service5 table th{color: #64a831;border-left:none;background: rgba(100,168,49,.1)}
+.serviceBox .service5 table td{padding: 10px 40px;line-height: 2em;border-right:none}
+.serviceBox .service5 table td li{color: #999}

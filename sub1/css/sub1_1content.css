@@ -1,0 +1,36 @@
+/* CEO 인사말 본문 */
+
+.contentArea .text{width: 510px;}
+.contentArea h3{font-size: 25px;line-height:1.5em}
+.contentArea p{line-height:2em;margin-top: 30px}
+
+
+/*박스1*/
+#content{1100px}
+.contentArea .box1{overflow: hidden;margin:120px 0 110px 0}
+
+.contentArea .box1 img{float: left}
+.contentArea .box1 .text{float:right;margin-right: 40px}
+.contentArea .box1 .text h3
+{padding-bottom: 30px;font-family: 'Nanum Myeongjo', serif;border-bottom: 1px solid #ccc;width: 510px}
+.contentArea .box1 .text h3 span{color:#64a831;}
+
+/*박스2*/
+.contentArea .box2{overflow: hidden;margin-bottom: 150px}
+
+.contentArea .box2 .text{float:left;margin-right:40px;text-align: right;}
+.contentArea .box2 img{float:right;}
+.contentArea .box2 .text h3
+{padding-bottom: 30px;font-family: 'Nanum Myeongjo', serif;border-bottom: 1px solid #ccc;width: 510px}
+.contentArea .box2 .text h3 span{color:#64a831;}
+
+/*jQery*/
+.contentArea .box1{position: relative; right:-1000px; top:0; opacity: 0;transition: all 1s}
+.contentArea .box2{position: relative; left:-1000px; top:0; opacity: 0;transition: all 1s}
+
+.contentArea .box1.boxMove{
+    right:0; opacity: 1 
+        }
+.contentArea .box2.boxMove{
+    left:0; opacity: 1 
+        }

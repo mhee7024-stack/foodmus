@@ -1,0 +1,56 @@
+/* MISSION&VISION 본문 */
+
+/*슬로건*/
+.contentArea .subTitle{margin: 90px 0 80px 0}
+.contentArea .subTitle p{text-align: center;font-family: 'Nanum Gothic', sans-serif;}
+.contentArea .subTitle p:nth-child(1){font-size:20px;color: #666;margin-bottom: 20px}
+.contentArea .subTitle p:nth-child(2){font-size:25px;line-height: 1.5em}
+.contentArea .subTitle p:nth-child(2) span{color: #f38300}
+
+/*depth*/
+a.tab {display:block;}
+.contlist{display: none}
+.contentArea .depth{overflow: hidden;margin-bottom: 70px}
+.contentArea .depth a{font-family: 'Nanum Gothic', sans-serif;border-top: 1px solid #999;border-bottom: 1px solid #999;}
+.contentArea .depth li:nth-child(1) a{margin-left: 318px;width: 190px;float: left}
+.contentArea .depth li:nth-child(2) a{margin-right: 318px;width: 190px;float: right}
+.contentArea .depth a{font-size: 20px;padding: 10px;color: #999;display: block;text-align: center}
+
+/*mission&vision*/
+.contentArea .depth1 .text{margin-top: 60px}
+.contentArea .depth1 .text h3{color:#64a831;font-size:45px; font-family: 'Roboto', sans-serif;margin-bottom: 20px}
+.contentArea .depth1 .text dt{font-weight: bold;margin-bottom: 30px; font-family: 'Nanum Myeongjo', serif;font-size: 20px}
+.contentArea .depth1 .text dd{line-height: 2em}
+
+/*mission*/
+.contentArea .depth1 .mission{overflow: hidden;margin-bottom: 75px}
+.contentArea .depth1 .mission img{width: 500px ;float: left;margin-right: 30px}
+.contentArea .depth1 .mission .text dd{text-align: justify;}
+/*vision*/
+.contentArea .depth1 .vision{overflow: hidden;margin-bottom: 150px}
+.contentArea .depth1 .vision .text{width: 570px ;float: left;margin-right: 30px}
+.contentArea .depth1 .vision .text{text-align: right;}
+
+/*핵심가치*/
+.contentArea .depth2 p{line-height: 1.5em;text-align: center; font-size: 25px;font-family: 'Nanum Gothic', sans-serif;margin-bottom: 80px}
+.contentArea .depth2 p span{font-size: 30px;color: #64a831}
+
+.contentArea .depth2 .box1{overflow: hidden;margin-bottom: 100px;background:url(../images/sub3/box1.jpg) no-repeat}
+.contentArea .depth2 .box1 dl{float:left;width: 275px;text-align: center}
+
+.contentArea .depth2 .box1 dl dt{color:#f38300;font-weight: bold;margin-bottom: 20px}
+.contentArea .depth2 .box1 dl dd{font-size: 18px;line-height: 1.5em}
+
+.contentArea .depth2 .box2{margin: 0 0 150px 100px}
+.contentArea .depth2 .box2 dl{overflow: hidden;margin-bottom: 30px;}
+.contentArea .depth2 .box2 dt
+{color: #fff;line-height: 1.5em;font-size: 20px;padding: 52.5px 0; background:#64a831 ;width: 165px;font-family: 'Nanum Gothic', sans-serif;text-align: center;float: left;border-radius: 90px;margin-right: 60px}
+.contentArea .depth2 .box2 dd{margin-top: 40px}
+.contentArea .depth2 .box2 dd li{line-height: 2em;list-style: square;color:#f38300}
+.contentArea .depth2 .box2 dd li span{color:#333}
+
+
+
+
+
+

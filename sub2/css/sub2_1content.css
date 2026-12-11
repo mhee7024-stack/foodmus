@@ -1,0 +1,64 @@
+/* 바른선 본문 */
+
+/* 바른선이란? */
+.contentArea h3{font-size:18px;font-family: 'Nanum Gothic', sans-serif;padding-top: 10px;background: url(../images/sub1/h3.jpg) 494px 0 no-repeat;text-align: center;margin:60px 0 20px 0}
+.contentArea>p:nth-of-type(1){text-align: center;margin-bottom: 20px;font-size: 25px;color: #64a831;font-family: 'Nanum Gothic', sans-serif;}
+.contentArea>p:nth-of-type(2){text-align: center;font-size: 18px;line-height: 1.5em}
+
+/* 왜바른선일까요 */
+.contentArea .brand{background: #eee;padding: 60px;overflow: hidden;margin:50px 0 80px 0 }
+.contentArea .brand img{width: 250px;float: left;margin-right:40px}
+.contentArea .brand dl{margin-top: 14px}
+.contentArea .brand dt{font-size: 20px;font-weight: bold;margin-bottom: 20px}
+.contentArea .brand dd{line-height: 1.5em}
+
+
+/* 바로가기 */
+.contentArea .brandStory .skipMenu{padding-left: 250px;;border-bottom: 1px solid #64a831;overflow: hidden;font-family: 'Nanum Gothic', sans-serif;margin-bottom:80px}
+.contentArea .brandStory .skipMenu li{font-size:20px;width: 160px;float: left;text-align: center;padding: 20px}
+.contentArea .brandStory .skipMenu li a:hover{color:#64a831}
+
+/* 탄생이야기 */
+.contentArea .brandStory .story1 p{font-family: 'Nanum Gothic', sans-serif;font-size:20px;text-align: center;line-height: 1.5em;margin-bottom: 90px}
+.contentArea .brandStory .story1 p span{color:#f38300}
+
+.contentArea .brandStory .story1 ul{overflow: hidden;margin-left: 50px}
+.contentArea .brandStory .story1 li{width: 310px;float: left;margin-right: 30px;text-align: justify}
+
+.contentArea .brandStory .story1 img{padding-bottom: 29px;border-bottom: 1px solid #ccc;margin-bottom: 30px}
+.contentArea .brandStory .story1 dt{text-align: center;font-size: 18px;font-weight: bold;margin-bottom: 20px}
+.contentArea .brandStory .story1 dd{line-height: 2em;padding: 0 15px}
+
+/* 바른먹거리 원칙 */
+.contentArea .brandStory .story2>p:nth-of-type(1){line-height: 1.5em;font-size: 20px;font-family: 'Nanum Gothic', sans-serif;text-align: center;
+    margin:200px 0 25px 0}
+.contentArea .brandStory .story2>p:nth-of-type(1) span{color:#f38300}
+.contentArea .brandStory .story2>p:nth-of-type(2){text-align: center;line-height: 1.5em}
+
+.contentArea .brandStory .story2Box{overflow: hidden;margin-top: 50px}
+.contentArea .brandStory .story2Box>li{margin:0 0 70px 50px;width: 450px;float:left}
+.contentArea .brandStory .story2Box>li:nth-child(2){height: 269px}
+
+.contentArea .brandStory .story2Box dt{padding: 15px;background:#64a831;font-weight: bold;color: #fff;font-size: 18px;margin-bottom: 10px;}
+.contentArea .brandStory .story2Box dd{padding: 20px;line-height: 1.5em;text-align: justify}
+.contentArea .brandStory .story2Box dd span{color:#b46b30}
+.contentArea .brandStory .story2Box dd li{margin-left: 20px;color: #f38300;list-style:outside}
+.contentArea .brandStory .story2Box dd li:nth-child(1){margin-top: 15px}
+
+/* 바른선 bi */
+.contentArea .brandStory .story3{margin-bottom: 150px}
+
+.contentArea .brandStory .story3 h4{font-family: 'Nanum Gothic', sans-serif;font-size: 20px;text-align: center;margin-bottom: 50px}
+.contentArea .brandStory .story3 h4 span{color:#f38300}
+
+.contentArea .brandStory .story3 .brand1{overflow: hidden;margin-bottom: 60px;border: 1px solid #ccc;padding: 50px}
+.contentArea .brandStory .story3 .brand1 img{float: left}
+
+.contentArea .brandStory .story3 .brand2{overflow: hidden;border: 1px solid #ccc;padding: 50px}
+.contentArea .brandStory .story3 .brand1 img{float: left;padding: 10px 20px 10px 0}
+.contentArea .brandStory .story3 .brand2 img{float: left;padding: 10px 20px 10px 0}
+
+.contentArea .brandStory .story3 dl{margin-left: 20px;}
+.contentArea .brandStory .story3 dt{color:#845834;font-size: 20px;font-weight:bold;margin-bottom: 20px}
+.contentArea .brandStory .story3 dd{line-height: 1.5em}
+.contentArea .brandStory .story3 dd span{color: #888;font-size: 14px}

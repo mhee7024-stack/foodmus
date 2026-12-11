@@ -1,0 +1,10 @@
+/*FAQ본문*/
+.contentArea{position: relative}
+.all{font-family: 'Nanum Gothic', sans-serif;position:absolute; top:-30px; right:130px; color:#333; text-decoration:none;color:#64a831}
+
+.faq{width: 860px;border-top: 3px solid #64a831;margin:0 auto;margin-top: 100px;margin-bottom: 150px}
+.faq .hide{border-bottom: 1px solid #7dbe4c}
+.faq li:first-child .a{border-bottom: 1px solid #7dbe4c;display: block}
+.faq .q{height: 51px;padding:30px 0 0 100px;font-size: 20px;font-family: 'Nanum Gothic', sans-serif;background: url(../images/sub2/line.jpg) 100px 80px  no-repeat,url(../images/sub2/q.jpg) 20px no-repeat;}
+
+.faq .a{display: none;text-align: justify;padding:0 65px 30px 100px;margin-top: 20px;line-height: 2em;background: url(../images/sub2/a.jpg) 20px 0 no-repeat;border-bottom: 1px solid #64a831;}

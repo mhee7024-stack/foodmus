@@ -1,0 +1,20 @@
+/*SNS본문*/
+.contentArea{position: relative}
+.all{font-family: 'Nanum Gothic', sans-serif;position:absolute; top:-30px; right:130px; color:#333; text-decoration:none;color:#64a831}
+
+.sns{overflow: hidden;padding:0 35px;margin-top: 100px;margin-bottom: 150px}
+.sns1{box-shadow: 0 0 3px 1px rgba(0,0,0,.1);margin: 3px 20px 3px 0;padding:15px;width: 294px;float: left;height: 430px}
+
+.sns1:last-child{margin-right: 0}
+
+.sns1:hover{background: #91d65d}
+
+dt{width: 300px;text-align: center;font-size: 25px;font-weight: bold;font-family: 'Roboto', sans-serif;margin-bottom: 20px;margin-bottom: 15px}
+.sns1:hover dt{color: #fff}
+
+.twt dt{color: #0ca5f3}
+.fb dt{color: #4b6095}
+.ig dt{color: #666}
+
+dd{border: 1px solid #ccc}
+.ig dd{width: 300px;height: 350px;overflow:scroll;}

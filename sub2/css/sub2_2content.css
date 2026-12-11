@@ -1,0 +1,75 @@
+/* 풀무원 본문 */
+
+/* 풀무원이란? */
+.contentArea h3{font-size:18px;font-family: 'Nanum Gothic', sans-serif;padding-top: 10px;background: url(../images/sub1/h3.jpg) 510px 0 no-repeat;text-align: center;margin:60px 0 20px 0}
+.contentArea>p:nth-of-type(1){text-align: center;margin-bottom: 20px;font-size: 25px;color: #64a831;font-family: 'Nanum Gothic', sans-serif;}
+.contentArea>p:nth-of-type(2){text-align: center;font-size: 18px;line-height: 1.5em;margin-bottom: 50px}
+
+/* 왜풀무원일까요 */
+.contentArea .brand{background:#f3f9e8;padding: 60px 85px;margin-bottom: 80px}
+.contentArea .brand img{margin-left: 340px}
+.contentArea .brand dl{text-align: center}
+.contentArea .brand dl dt{font-size: 20px;font-weight: bold;margin: 20px 0}
+
+.contentArea .brand dl{overflow: hidden}
+.contentArea .brand .box{margin-bottom: 50px}
+.contentArea .brand dl dd dt{color: #64a831;font-size: 16px}
+.contentArea .brand dl .box1{width: 450px;float: left}
+.contentArea .brand dl .box1 dd{padding: 0 20px;line-height: 1.5em;text-align:center;font-size: 15px}
+.contentArea .brand dl .box2{width: 450px;float:right}
+.contentArea .brand dl .box2 dd{padding: 0 20px;line-height: 1.5em;text-align:center;font-size: 15px}
+
+
+/* 바로가기 */
+.contentArea .brandStory .depth{padding-left: 350px;;border-bottom: 1px solid #64a831;overflow: hidden;font-family: 'Nanum Gothic', sans-serif;margin-bottom:80px}
+.contentArea .brandStory .depth li{font-size:20px;width: 160px;float: left;text-align: center;padding: 20px}
+.contentArea .brandStory .depth li a:hover{color:#64a831}
+
+/* 먹거리 원칙 */
+.contentArea .story1{text-align: center;line-height: 1.5em;margin-bottom: 170px}
+.contentArea .story1 p{text-align: center;line-height: 1.5em}
+.contentArea .story1 p:nth-of-type(1){font-family: 'Nanum Gothic', sans-serif;font-size: 20px;margin-bottom: 30px}
+.contentArea .story1 p:nth-of-type(1) span{color:#f38300}
+.contentArea .story1 p:nth-of-type(2){margin-bottom: 50px}
+
+.contentArea .story1 ul{text-align: center}
+.contentArea .story1 dl>ul>li{margin-bottom: 30px}
+.contentArea .story1 dt{padding: 15px;background:#64a831;font-weight: bold;color: #fff;font-size: 18px;width: 370px;margin: 0 auto;margin-bottom: 20px}
+.contentArea .story1 dd li{line-height: 2em}
+.contentArea .story1 dd li:last-of-type{margin-bottom: 30px}
+.contentArea .story1 dd li span{color:#b46b30}
+
+/* 풀무원 bi */
+.contentArea .story2 h4{font-family: 'Nanum Gothic', sans-serif;font-size: 20px;text-align: center;margin-bottom: 50px}
+.contentArea .story2 h4 span{color:#f38300}
+
+.contentArea .story2 .brandLogo{padding: 50px;border: 1px solid #ccc;overflow: hidden;margin-bottom: 150px}
+.contentArea .story2 .brandLogo img{width: 210px;float: left;margin-right: 30px;margin-bottom: 50px}
+.contentArea .story2 .brandLogo>dl>dt{font-size:20px;color: #845834;margin-bottom:20px;font-weight: bold}
+.contentArea .story2 .brandLogo>dl>dd{line-height: 1.5em}
+
+.contentArea .story2 .brandLogo dd .colorBox{border-top: 1px solid #ccc;padding-top: 50px;clear: both;overflow: hidden}
+.contentArea .story2 .brandLogo dd .colorBox dt{font-size: 16px;color: #333}
+.contentArea .story2 .brandLogo dd .colorBox dd{font-size: 14px;color: #999}
+
+.contentArea .story2 .brandLogo dd .colorBox .box{margin-top: 7px;width: 100px;height: 33px;margin-right: 20px}
+
+.contentArea .story2 .brandLogo dd .colorBox .color1{width: 340px;float: left;overflow: hidden;margin-right: 20px}
+.contentArea .story2 .brandLogo dd .colorBox .color1 .box{float: left;background: #8ec31f}
+
+.contentArea .story2 .brandLogo dd .colorBox .color2{width: 330px;float: left;overflow: hidden;}
+.contentArea .story2 .brandLogo dd .colorBox .color2 .box{float: left;background: #005411;}
+
+.contentArea .story2 .brandLogo dd .colorBox p{font-size: 14px;line-height: 2em;padding-top: 20px;clear: both}
+
+
+
+
+
+
+
+
+
+
+
+
