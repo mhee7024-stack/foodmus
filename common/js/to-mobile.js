@@ -31,7 +31,16 @@
     }
 
     function check() {
-        if (mq.matches && !wantsPc()) location.replace(target());
+        if (mq.matches && !wantsPc()) {
+            var match = location.pathname.match(/foodmus\/(.*)$/);
+            var page = match ? (match[1] || 'index.html') : 'index.html';
+            try {
+                sessionStorage.setItem('foodmus-auto-mobile', JSON.stringify({
+                    desktop: page, mobile: MAP[page] || 'index.html'
+                }));
+            } catch (e) {}
+            location.replace(target());
+        }
     }
 
     check();

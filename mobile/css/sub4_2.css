@@ -15,6 +15,6 @@
 .serviceBox .service5{margin-bottom: 60px}
 .serviceBox .service5 table{width:100%;border-top: 2px solid #64a831; border-bottom: 2px solid #64a831}
 .serviceBox .service5 table th,table td{border:1px solid #ccc;}
-.serviceBox .service5 table th{color: #64a831;border-left:none;background: rgba(100,168,49,.1);font-size: .96em}
+.serviceBox .service5 table th{color: #64a831;border-left:none;background: rgba(100,168,49,.1);font-size: .96em;line-height:1.5;padding:8px 0}
 .serviceBox .service5 table td{padding: 8px 2%;line-height: 1.5em;border-right:none;font-size: .95em}
 .serviceBox .service5 table td li{color: #999}

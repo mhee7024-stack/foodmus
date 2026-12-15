@@ -1,35 +1,39 @@
+﻿$(function () {
+    var $header = $('#headerArea');
+    var $menu = $('.dropdownmenu');
+    var $submenus = $menu.find('.menu ul');
+    var desktop = window.matchMedia('(min-width: 1100px)');
 
-$(document).ready(function() {
+    function openMenu() {
+        if (!desktop.matches) return;
+        $submenus.stop(true, true).fadeIn('fast');
+        $header.stop(true, true).animate({height: 270}, 'fast');
+    }
 
-    //2depth 메뉴 호버시 여닫기
-    $('.dropdownmenu').hover(
-        function(){ 
-            $('.dropdownmenu .menu ul').fadeIn('fast',function(){$(this).stop();});
-	        $('#headerArea').animate({height:270},'fast').clearQueue();
-        },function(){
-	        $('.dropdownmenu .menu ul').fadeOut('fast');
-            $('#headerArea').animate({height:156},'fast').clearQueue();
-        });
-            
-    
-       //1depth메뉴 효과
-        $('.dropdownmenu .menu').hover(
-          function() { 
-	        $('.depth1', this).animate({top:-20},'fast').clearQueue();
-        },function() {
-	      $('.depth1', this).animate({top:0},'fast').clearQueue();
-        });
-    
-        //tab 처리
+    function closeMenu() {
+        if (!desktop.matches) return;
+        $submenus.stop(true, true).fadeOut('fast');
+        $header.stop(true, true).animate({height: 156}, 'fast');
+    }
 
-          $('.dropdownmenu .menu .depth1').on('focus', function () {        $('.dropdownmenu .menu ul').slideDown('fast');
-              $('#headerArea').animate({height:270},'fast').clearQueue();
-          });
+    $menu.on('mouseenter focusin', openMenu);
+    $header.on('mouseleave', function () {
+        if (!$menu.find(':focus').length) closeMenu();
+    });
+    $menu.on('focusout', function () {
+        setTimeout(function () {
+            if (!$menu.find(':focus').length && !$header.is(':hover')) closeMenu();
+        }, 0);
+    });
+    function resetAtBreakpoint() {
+        $header.stop(true, true).css('height', '');
+        $submenus.stop(true, true).css('display', '');
+    }
+    if (desktop.addEventListener) desktop.addEventListener('change', resetAtBreakpoint);
+    else if (desktop.addListener) desktop.addListener(resetAtBreakpoint);
 
-         $('.dropdownmenu .m5 li:last').find('a').on('blur', function () {        
-              $('ul.dropdownmenu li.menu ul').slideUp('fast');
-              $('#headerArea').animate({height:156},'fast').clearQueue();
-         });
-    
+    $menu.find('.menu').hover(
+        function () { $('.depth1', this).stop(true, true).animate({top: -20}, 'fast'); },
+        function () { $('.depth1', this).stop(true, true).animate({top: 0}, 'fast'); }
+    );
 });
-
