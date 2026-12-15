@@ -17,4 +17,6 @@ dt{width: 300px;text-align: center;font-size: 25px;font-weight: bold;font-family
 .ig dt{color: #666}
 
 dd{border: 1px solid #ccc}
-.ig dd{width: 300px;height: 350px;overflow:scroll;}
+.ig dd{width:300px;height:350px;overflow-x:hidden;overflow-y:auto;}
+.ig dd iframe.instagram-media{width:100% !important;min-width:0 !important;box-sizing:border-box;}
+.twt dd > a.twitter-timeline{display:block;padding:22px 12px;text-align:center;color:#126a9f;font-size:14px;line-height:1.5;text-decoration:underline;}
